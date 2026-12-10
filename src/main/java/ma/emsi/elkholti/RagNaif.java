@@ -31,6 +31,8 @@ public class RagNaif {
         ChatModel model = GoogleGenAiChatModel.builder()
                 .apiKey(System.getenv("GEMINI_KEY"))
                 .modelName("gemini-3.5-flash-lite")
+                .logRequests(true)
+                .logResponses(true)
                 .build();
 
         // Phase 1 : Enregistrement des embeddings
